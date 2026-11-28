@@ -1,0 +1,6 @@
+student101,1984,3,Harry Potter,5,Pride and Prejudice,0,The Great Gatsby,3,The Hobbit,3,To Kill a Mockingbird,5
+student102,1984,3,Harry Potter,5,Pride and Prejudice,-3,The Great Gatsby,1,The Hobbit,5,To Kill a Mockingbird,3
+student103,1984,5,Harry Potter,3,Pride and Prejudice,5,The Great Gatsby,3,The Hobbit,-1,To Kill a Mockingbird,0
+student104,1984,1,Harry Potter,5,Pride and Prejudice,-5,The Great Gatsby,-1,The Hobbit,5,To Kill a Mockingbird,5
+student105,1984,5,Harry Potter,-1,Pride and Prejudice,5,The Great Gatsby,5,The Hobbit,-3,To Kill a Mockingbird,-1
+student106,1984,3,Harry Potter,3,Pride and Prejudice,1,The Great Gatsby,1,The Hobbit,3,To Kill a Mockingbird,3

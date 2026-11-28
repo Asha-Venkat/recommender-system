@@ -1,0 +1,50 @@
+student101,Avatar,5
+student101,Frozen,3
+student101,Inception,5
+student101,Jurassic Park,3
+student101,The Avengers,4
+student101,The Dark Knight,5
+student101,The Godfather,5
+student101,Toy Story,3
+student102,Avatar,5
+student102,Frozen,-3
+student102,Inception,5
+student102,Jurassic Park,3
+student102,The Avengers,5
+student102,The Dark Knight,3
+student102,The Godfather,3
+student102,Titanic,1
+student102,Toy Story,5
+student103,Frozen,5
+student103,Inception,3
+student103,Jurassic Park,1
+student103,The Avengers,-1
+student103,The Lion King,5
+student103,Titanic,5
+student103,Toy Story,5
+student104,Avatar,3
+student104,Frozen,-5
+student104,Inception,3
+student104,Jurassic Park,5
+student104,The Avengers,5
+student104,The Dark Knight,5
+student104,The Godfather,5
+student104,Toy Story,1
+student105,Frozen,5
+student105,Inception,-1
+student105,Jurassic Park,-1
+student105,The Avengers,-3
+student105,The Dark Knight,-1
+student105,The Lion King,5
+student105,Titanic,5
+student105,Toy Story,3
+student106,Avatar,3
+student106,Frozen,1
+student106,Inception,3
+student106,Jurassic Park,1
+student106,The Avengers,3
+student106,The Dark Knight,3
+student106,The Godfather,3
+student106,The Lion King,1
+student106,Titanic,1
+student106,Toy Story,3
